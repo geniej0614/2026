@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이진희영어학원 | 2027 겨울방학 특강 안내 및 신청</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            950: '#0D261E',
+                            900: '#13372C',
+                            800: '#1B4D3E',
+                            700: '#246350',
+                            600: '#2F7D66',
+                            100: '#E5EFEA',
+                            50: '#F2F7F4',
+                        },
+                        charcoal: {
+                            900: '#222624',
+                            800: '#333735',
+                            700: '#4A4F4D',
+                            600: '#656A68',
+                        },
+                        gold: {
+                            200: '#F0E3C2',
+                            300: '#E0CB97',
+                            400: '#C8A96A',
+                            500: '#B08F4E',
+                            600: '#8C6E34',
+                        },
+                        warm: {
+                            50: '#FAF8F5',
+                            100: '#F3EFEA',
+                            200: '#E6E0D6',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans KR"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                        serif: ['"Noto Serif KR"', 'serif'],
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        body {
+            background-color: #FAF8F5;
+            color: #333735;
+            font-family: "Noto Sans KR", sans-serif;
+            word-break: keep-all;
+            overflow-wrap: break-word;
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #F0E3C2 0%, #C8A96A 55%, #A68442 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-shadow {
+            box-shadow: 0 12px 32px -12px rgba(27, 77, 62, 0.08);
+        }
+        .slot-btn.is-selected {
+            background-color: #1B4D3E;
+            color: #F0E3C2;
+            border-color: #1B4D3E;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-800 selection:text-gold-200">
+
+    <!-- 상단 네비게이션 -->
+    <header class="sticky top-0 z-40 bg-brand-950/95 backdrop-blur-md border-b border-gold-400/20 text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+            <a href="./index.html" class="flex flex-col leading-tight">
+                <span class="font-serif font-bold text-lg sm:text-xl tracking-wide text-white">이진희영어학원</span>
+                <span class="text-[10px] sm:text-xs tracking-[0.2em] text-gold-300 font-medium mt-0.5">SINCE 2021</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-warm-100/90">
+                <a href="#programs" class="hover:text-gold-300 transition">특강 안내</a>
+                <a href="#rules" class="hover:text-gold-300 transition">운영 규정</a>
+                <a href="#apply" class="px-4 py-2 rounded-full bg-gold-400 text-brand-950 font-bold hover:bg-gold-300 transition shadow">특강 신청하기</a>
+            </nav>
+            <a href="#apply" class="md:hidden px-3.5 py-1.5 rounded-full bg-gold-400 text-brand-950 text-xs font-bold shadow">
+                특강 신청하기
+            </a>
+        </div>
+    </header>
+
+    <!-- 히어로 -->
+    <section class="relative bg-brand-800 text-white pt-16 pb-20 sm:pt-24 sm:pb-28 px-4 sm:px-6">
+        <div class="absolute inset-0 bg-gradient-to-b from-[#13372C] to-[#1B4D3E] pointer-events-none"></div>
+        <div class="relative max-w-4xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold-400/40 bg-brand-950/60 text-gold-300 text-xs sm:text-sm font-medium mb-6 tracking-wide">
+                <i class="fa-solid fa-snowflake text-gold-400"></i>
+                <span>2027 WINTER SPECIAL</span>
+            </div>
+            <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight mb-5 leading-snug">
+                2027 겨울방학 <span class="gold-gradient-text">집중 특강 안내 및 신청</span>
+            </h1>
+            <p class="text-warm-100/90 text-sm sm:text-base mb-8">
+                기간 <strong>2027.1.11(월) ~ 2.26(금)</strong> · 주 2회 120분 · 중등 10회 / 고등 12회
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="#apply" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gold-400 text-brand-950 font-bold text-sm sm:text-base hover:bg-gold-300 transition shadow-lg">
+                    지금 신청하기
+                </a>
+                <a href="#programs" class="w-full sm:w-auto px-7 py-3.5 rounded-xl border border-gold-400/50 text-gold-300 font-semibold text-sm sm:text-base hover:bg-white/5 transition">
+                    특강 구성 보기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 특강 라인업 (4개 동일 카드 디자인) -->
+    <section id="programs" class="py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold tracking-[0.25em] text-gold-600 uppercase">Winter Courses</span>
+                <h2 class="font-serif text-2xl sm:text-4xl font-bold text-brand-950 mt-2">2027 겨울방학 특강 프로그램</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- 1 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-warm-200 card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-brand-50 border border-brand-100 text-brand-800 text-xs font-bold">대상 · 예비중</span>
+                            <span class="text-sm font-bold text-brand-900 text-right">10회 · 총 22.5만원<span class="block text-xs font-normal text-charcoal-600">(회당 22,500원)</span></span>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-950 mb-3">예비중 실전 문제풀이 및 서술형</h3>
+                        <p class="text-charcoal-700 text-sm sm:text-base leading-relaxed">
+                            실전 문제풀이와 서술형 기초를 다지며 중학교 내신 적응력을 높입니다.
+                        </p>
+                    </div>
+                    <p class="mt-6 pt-4 border-t border-warm-200 text-xs sm:text-sm text-charcoal-600 font-medium">
+                        담당 · 권현수 선생님
+                    </p>
+                </div>
+
+                <!-- 2 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-warm-200 card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-brand-50 border border-brand-100 text-brand-800 text-xs font-bold">대상 · 예비중2~3</span>
+                            <span class="text-sm font-bold text-brand-900 text-right">10회 · 총 22.5만원<span class="block text-xs font-normal text-charcoal-600">(회당 22,500원)</span></span>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-950 mb-3">중등 핵심 문법 개념 정리 및 서술형</h3>
+                        <p class="text-charcoal-700 text-sm sm:text-base leading-relaxed">
+                            중등 필수 문법 개념을 체계적으로 정리하고 서술형 Writing까지 완성합니다.
+                        </p>
+                    </div>
+                    <p class="mt-6 pt-4 border-t border-warm-200 text-xs sm:text-sm text-charcoal-600 font-medium">
+                        담당 · 이진희 선생님
+                    </p>
+                </div>
+
+                <!-- 3 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-warm-200 card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-brand-50 border border-brand-100 text-brand-800 text-xs font-bold">대상 · 예비고~고등학생</span>
+                            <span class="text-sm font-bold text-brand-900 text-right">12회 · 총 39만원<span class="block text-xs font-normal text-charcoal-600">(회당 32,500원)</span></span>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-950 mb-3">고등 어법 서술형</h3>
+                        <p class="text-charcoal-700 text-sm sm:text-base leading-relaxed">
+                            고등 어법 정리와 서술형을 한 번에 대비합니다. 마지막에는 실제 인근 학교(아라고·이음고·원당고 등) 기출 문제를 활용해 실전 감각을 기릅니다.
+                        </p>
+                    </div>
+                    <p class="mt-6 pt-4 border-t border-warm-200 text-xs sm:text-sm text-charcoal-600 font-medium">
+                        담당 · 이진희 선생님
+                    </p>
+                </div>
+
+                <!-- 4 -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-warm-200 card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-brand-50 border border-brand-100 text-brand-800 text-xs font-bold">대상 · 전 재원생</span>
+                            <span class="text-sm font-bold text-brand-800">무료</span>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-950 mb-3">어휘 챌린지</h3>
+                        <p class="text-charcoal-700 text-sm sm:text-base leading-relaxed">
+                            겨울방학 동안 매일 꾸준한 어휘 학습으로 탄탄한 기본기를 완성합니다.
+                        </p>
+                    </div>
+                    <p class="mt-6 pt-4 border-t border-warm-200 text-xs sm:text-sm text-charcoal-600 font-medium">
+                        특강 참여 혜택 프로그램
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 운영 규정 -->
+    <section id="rules" class="py-14 bg-warm-100 px-4 sm:px-6 border-t border-warm-200">
+        <div class="max-w-4xl mx-auto bg-white rounded-3xl p-7 sm:p-9 border border-warm-200 card-shadow">
+            <h2 class="font-serif text-xl sm:text-2xl font-bold text-brand-950 mb-5 flex items-center gap-2">
+                <i class="fa-solid fa-circle-info text-gold-500"></i>
+                특강 운영 및 결석 규정
+            </h2>
+            <ul class="space-y-2.5 text-sm sm:text-base text-charcoal-800 leading-relaxed">
+                <li><strong>· 특강 기간:</strong> 2027년 1월 11일(월) ~ 2월 26일(금)</li>
+                <li><strong>· 수업 형태:</strong> 주 2회 · 회당 120분 · 중등 특강 10회(회당 22,500원) / 고등 특강 12회(회당 32,500원)</li>
+                <li><strong>· 결석 규정:</strong> 특강은 별도 보강이 진행되지 않으며, 결석 시 <strong>3월 원비에서 차감</strong>됩니다.</li>
+                <li><strong>· 시간표 편성 기준:</strong> 평일 10:00~15:00 사이 수강 불가 시간(이동 시간 포함)을 반영해 반을 배정합니다.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 신청 폼 -->
+    <section id="apply" class="py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-4xl mx-auto bg-white rounded-3xl p-7 sm:p-11 border border-warm-200 card-shadow">
+            <div class="text-center mb-9">
+                <span class="text-xs font-bold tracking-[0.25em] text-gold-600 uppercase">Application</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brand-950 mt-2">겨울방학 특강 신청서</h2>
+            </div>
+
+            <form id="winter-form" class="space-y-7" onsubmit="event.preventDefault(); submitWinterApplication(this);">
+                <!-- 학생 이름 -->
+                <div>
+                    <label for="studentName" class="block text-sm font-bold text-brand-950 mb-2">
+                        학생 이름 <span class="text-rose-600">*</span>
+                    </label>
+                    <input
+                        id="studentName"
+                        name="studentName"
+                        type="text"
+                        required
+                        placeholder="예: 홍길동 (학교/학년 포함 시 예: 홍길동·아라고1)"
+                        class="w-full rounded-xl border border-warm-200 px-4 py-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-brand-800"
+                    >
+                </div>
+
+                <!-- 희망 특강 -->
+                <div>
+                    <span class="block text-sm font-bold text-brand-950 mb-2.5">
+                        희망 특강 (복수 선택 가능) <span class="text-rose-600">*</span>
+                    </span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-warm-200 bg-warm-50 cursor-pointer hover:border-brand-800 transition">
+                            <input type="checkbox" name="programs" value="예비중 실전 문제풀이 및 서술형(10회)" class="rounded text-brand-800 focus:ring-brand-800">
+                            <span>예비중 실전 문제풀이 및 서술형 (10회)</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-warm-200 bg-warm-50 cursor-pointer hover:border-brand-800 transition">
+                            <input type="checkbox" name="programs" value="중등 핵심 문법 개념 정리 및 서술형(10회)" class="rounded text-brand-800 focus:ring-brand-800">
+                            <span>중등 핵심 문법 개념 정리 및 서술형 (10회)</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-warm-200 bg-warm-50 cursor-pointer hover:border-brand-800 transition">
+                            <input type="checkbox" name="programs" value="고등 어법 서술형(12회)" class="rounded text-brand-800 focus:ring-brand-800">
+                            <span>고등 어법 서술형 (12회)</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3.5 rounded-xl border border-warm-200 bg-warm-50 cursor-pointer hover:border-brand-800 transition">
+                            <input type="checkbox" name="programs" value="어휘 챌린지(무료)" class="rounded text-brand-800 focus:ring-brand-800">
+                            <span>어휘 챌린지 (무료)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 스케줄 모드 -->
+                <div>
+                    <span class="block text-sm font-bold text-brand-950 mb-2.5">수강 가능 시간 입력 방식</span>
+                    <div class="flex flex-wrap gap-3 text-sm">
+                        <label class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-warm-200 bg-warm-50 cursor-pointer">
+                            <input type="radio" name="scheduleMode" value="slots" checked onchange="toggleScheduleMode(this.value)">
+                            <span>불가 시간 직접 선택</span>
+                        </label>
+                        <label class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-warm-200 bg-warm-50 cursor-pointer">
+                            <input type="radio" name="scheduleMode" value="undecided" onchange="toggleScheduleMode(this.value)">
+                            <span>추후 협의 / 미정</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 불가 시간 그리드 -->
+                <div id="slot-picker-wrap" class="space-y-3 bg-warm-50 p-5 rounded-2xl border border-warm-200">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-sm font-bold text-brand-950">평일 수강 불가 시간 (10:00~15:00)</span>
+                        <div class="flex flex-wrap gap-2 text-xs">
+                            <button type="button" onclick="setPresetSlots('clear')" class="px-3 py-1.5 rounded-lg bg-white border border-warm-200 hover:border-brand-800 font-medium">초기화</button>
+                        </div>
+                    </div>
+
+                    <div id="slot-grid" class="overflow-x-auto"></div>
+                    <p class="text-xs text-charcoal-600">
+                        선택됨: <strong id="unavailable-summary" class="text-brand-900">선택된 불가 시간 없음</strong>
+                    </p>
+                </div>
+
+                <!-- 결석 예정 일정 -->
+                <div>
+                    <label for="plannedAbsence" class="block text-sm font-bold text-brand-950 mb-2">
+                        결석 예정 일정 (선택)
+                    </label>
+                    <input
+                        id="plannedAbsence"
+                        name="plannedAbsence"
+                        type="text"
+                        placeholder="예: 1/20(수)~1/22(금) 가족여행, 없으면 비워두세요"
+                        class="w-full rounded-xl border border-warm-200 px-4 py-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-brand-800"
+                    >
+                </div>
+
+                <!-- 동의 -->
+                <label class="flex items-start gap-3 p-4 rounded-2xl bg-warm-50 border border-warm-200 text-sm cursor-pointer">
+                    <input type="checkbox" required class="mt-1 rounded text-brand-800 focus:ring-brand-800">
+                    <span>특강 결석 시 별도 보강이 없으며 3월 원비에서 차감되는 규정을 확인했습니다.</span>
+                </label>
+
+                <button
+                    type="submit"
+                    class="w-full py-4 rounded-xl bg-brand-800 text-gold-200 font-bold text-base hover:bg-brand-900 transition shadow-lg"
+                >
+                    특강 신청하기
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="bg-brand-950 text-warm-100/80 py-10 px-4 sm:px-6 border-t border-gold-400/20">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="font-serif text-base sm:text-lg font-bold text-white">
+                이진희영어학원 <span class="text-gold-400/60 mx-2">|</span>
+                <span class="font-sans text-xs sm:text-sm font-normal text-warm-100/85">검단신도시 중·고등 입시영어 전문</span>
+                <span class="text-gold-400/60 mx-2">|</span>
+                <span class="font-sans text-xs sm:text-sm font-semibold tracking-widest text-gold-300">SINCE 2021</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- 완료 모달 -->
+    <div id="complete-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-7 shadow-2xl border border-warm-200 space-y-5">
+            <div class="flex items-center justify-between">
+                <h3 class="font-serif text-xl font-bold text-brand-950">신청이 접수되었습니다</h3>
+                <button type="button" onclick="closeCompleteModal()" class="text-charcoal-600 hover:text-brand-950 text-xl">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <textarea id="summary-text" rows="6" readonly class="w-full rounded-xl bg-warm-50 border border-warm-200 p-3.5 text-sm text-charcoal-800"></textarea>
+            <div class="flex gap-3">
+                <button type="button" onclick="copySummaryText()" class="flex-1 py-3 rounded-xl bg-gold-400 text-brand-950 font-bold text-sm hover:bg-gold-300 transition">
+                    내용 복사하기
+                </button>
+                <button type="button" onclick="closeCompleteModal()" class="px-5 py-3 rounded-xl border border-warm-200 text-charcoal-800 font-semibold text-sm hover:bg-warm-50 transition">
+                    닫기
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwVl342ZbL0-J9O1FtXIJAsZsUw_0oarepFqFOrtGa3ZJ4i7kWaCB8t1KV_qUH4uEIgZg/exec';
+        const DAYS = ['월', '화', '수', '목', '금'];
+        const SLOTS = [
+            '10:00~11:00',
+            '11:00~12:00',
+            '12:00~13:00',
+            '13:00~14:00',
+            '14:00~15:00'
+        ];
+        const unavailableSlots = new Set();
+
+        function renderSlotGrid() {
+            const wrap = document.getElementById('slot-grid');
+            const headerCells = DAYS.map(d => `<th class="py-2 px-2 text-center text-xs font-bold text-brand-950">${d}</th>`).join('');
+            const rows = SLOTS.map(slot => {
+                const cells = DAYS.map(day => {
+                    const key = `${day}_${slot}`;
+                    return `
+                        <td class="p-1">
+                            <button
+                                type="button"
+                                data-slot-key="${key}"
+                                aria-pressed="false"
+                                onclick="toggleSlot('${day}', '${slot}')"
+                                class="slot-btn w-full py-2 px-2 rounded-lg border border-warm-200 bg-white text-xs text-charcoal-800 hover:border-brand-800 transition"
+                            >
+                                ${slot}
+                            </button>
+                        </td>
+                    `;
+                }).join('');
+                return `<tr>${cells}</tr>`;
+            }).join('');
+
+            wrap.innerHTML = `
+                <table class="w-full min-w-[540px] border-collapse">
+                    <thead><tr>${headerCells}</tr></thead>
+                    <tbody>${rows}</tbody>
+                </table>
+            `;
+        }
+
+        function toggleSlot(day, slot) {
+            const key = `${day}_${slot}`;
+            if (unavailableSlots.has(key)) unavailableSlots.delete(key);
+            else unavailableSlots.add(key);
+            syncSlotUI();
+        }
+
+        function setPresetSlots(mode) {
+            unavailableSlots.clear();
+            syncSlotUI();
+        }
+
+        function syncSlotUI() {
+            document.querySelectorAll('[data-slot-key]').forEach(el => {
+                const active = unavailableSlots.has(el.dataset.slotKey);
+                el.classList.toggle('is-selected', active);
+                el.setAttribute('aria-pressed', String(active));
+            });
+            const summaryEl = document.getElementById('unavailable-summary');
+            if (summaryEl) {
+                const list = Array.from(unavailableSlots);
+                summaryEl.textContent = list.length ? list.join(', ') : '선택된 불가 시간 없음';
+            }
+        }
+
+        function toggleScheduleMode(mode) {
+            const wrap = document.getElementById('slot-picker-wrap');
+            if (!wrap) return;
+            wrap.classList.toggle('opacity-50', mode === 'undecided');
+            wrap.querySelectorAll('button').forEach(btn => {
+                btn.disabled = mode === 'undecided';
+            });
+        }
+
+        function buildPayload(formEl) {
+            const fd = new FormData(formEl);
+            const studentName = (fd.get('studentName') || '').toString().trim();
+            const programs = fd.getAll('programs').map(v => v.toString());
+            const scheduleMode = (fd.get('scheduleMode') || 'slots').toString();
+            const plannedAbsence = (fd.get('plannedAbsence') || '').toString().trim() || '없음';
+            const slotList = Array.from(unavailableSlots);
+
+            return {
+                submittedAt: new Date().toLocaleString('ko-KR'),
+                studentName,
+                programs,
+                scheduleMode,
+                unavailableSlots: slotList,
+                unavailableText: scheduleMode === 'undecided'
+                    ? '추후 협의 / 미정'
+                    : (slotList.length ? slotList.join(', ') : '불가 시간 없음'),
+                plannedAbsence
+            };
+        }
+
+        async function submitWinterApplication(formEl) {
+            const payload = buildPayload(formEl);
+            if (!payload.studentName) {
+                alert('학생 이름을 입력해 주세요.');
+                return;
+            }
+            if (!payload.programs.length) {
+                alert('희망 특강을 1개 이상 선택해 주세요.');
+                return;
+            }
+
+            const submitBtn = formEl.querySelector('[type="submit"]');
+            const originalText = submitBtn ? submitBtn.textContent : '';
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = '접수 중...';
+            }
+
+            try {
+                await fetch(GOOGLE_SCRIPT_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: JSON.stringify(payload)
+                });
+                openCompleteModal(payload);
+            } catch (err) {
+                console.error(err);
+                alert('전송 중 오류가 발생했습니다. 잠시 후 다시 시도하거나 복사하기 기능을 이용해 주세요.');
+            } finally {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = originalText;
+                }
+            }
+        }
+
+        function formatSummaryText(payload) {
+            return [
+                '[2027 겨울방학 특강 신청]',
+                `학생: ${payload.studentName}`,
+                `특강: ${payload.programs.join(', ')}`,
+                `불가 시간: ${payload.unavailableText}`,
+                `결석 예정: ${payload.plannedAbsence}`
+            ].join('\n');
+        }
+
+        function openCompleteModal(payload) {
+            const modal = document.getElementById('complete-modal');
+            const textEl = document.getElementById('summary-text');
+            if (textEl) textEl.value = formatSummaryText(payload);
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeCompleteModal() {
+            const modal = document.getElementById('complete-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        async function copySummaryText() {
+            const textEl = document.getElementById('summary-text');
+            if (!textEl) return;
+            try {
+                await navigator.clipboard.writeText(textEl.value);
+                alert('신청 내용이 복사되었습니다.');
+            } catch {
+                textEl.select();
+                document.execCommand('copy');
+                alert('신청 내용이 복사되었습니다.');
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderSlotGrid();
+            syncSlotUI();
+        });
+    </script>
+</body>
+</html>
